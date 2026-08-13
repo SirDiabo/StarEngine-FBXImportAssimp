@@ -1,0 +1,18 @@
+THIRD PARTY LICENSES
+=====================
+
+This module incorporates the following third-party software:
+
+---
+
+Assimp (Open Asset Import Library)
+-----------------------------------
+
+Copyright (c) 2006-2026, assimp team
+
+Licensed under the 3-Clause BSD License. The full license text is available at
+https://github.com/assimp/assimp/blob/master/LICENSE and is vendored alongside the library at
+external/assimp/LICENSE.
+
+Assimp's own FBX importer is a native, from-scratch implementation and does not require or
+bundle the proprietary Autodesk FBX SDK.
