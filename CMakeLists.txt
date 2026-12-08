@@ -15,6 +15,14 @@ if(NOT TARGET assimp)
     add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/external/assimp" "${CMAKE_CURRENT_BINARY_DIR}/assimp")
 endif()
 
+if(MSVC)
+    foreach(_assimp_target assimp zlibstatic)
+        if(TARGET ${_assimp_target})
+            target_compile_options(${_assimp_target} PRIVATE /FS)
+        endif()
+    endforeach()
+endif()
+
 file(GLOB FBXImportAssimpModule_SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/*.cpp")
 
 add_library(FBXImportAssimpModule STATIC ${FBXImportAssimpModule_SOURCES})
