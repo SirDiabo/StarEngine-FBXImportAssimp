@@ -1,5 +1,5 @@
 name=FBXImportAssimp
-version=1.0
+version=1.1
 description=Imports .fbx model files (mesh, skeleton, animation, blend shapes) by converting them to .glb via Assimp, then handing off to the engine's existing glTF import pipeline.
 author=StarEngine
 thumb=FBXImportAssimp.png
